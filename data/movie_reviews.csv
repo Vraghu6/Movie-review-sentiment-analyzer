@@ -1,0 +1,509 @@
+review,sentiment
+"The movie was amazing with excellent acting and a strong story",Positive
+"I loved the film because it was emotional and beautifully made",Positive
+"The acting was great and the plot kept me interested",Positive
+"Fantastic movie with wonderful performances and great direction",Positive
+"This film was enjoyable and the characters were very engaging",Positive
+"An excellent story with beautiful visuals and strong emotions",Positive
+"I really liked this movie and would watch it again",Positive
+"The movie had a powerful message and impressive acting",Positive
+"Brilliant film with a touching story and great music",Positive
+"The direction was excellent and the movie felt fresh",Positive
+"The film was inspiring and very well written",Positive
+"I enjoyed the movie from start to finish",Positive
+"The performances were outstanding and the story was meaningful",Positive
+"A heartwarming movie with excellent character development",Positive
+"The movie was entertaining and emotionally satisfying",Positive
+"The story was beautiful and the actors did a great job",Positive
+"This was one of the best movies I have seen recently",Positive
+"The film was creative engaging and very enjoyable",Positive
+"I liked the pacing and the ending was satisfying",Positive
+"The movie was well made and full of memorable moments",Positive
+"The movie was terrible and boring from beginning to end",Negative
+"I hated the film because the acting was weak and the story was poor",Negative
+"The plot was confusing and the movie felt too long",Negative
+"Awful movie with bad acting and terrible direction",Negative
+"This film was disappointing and the characters were dull",Negative
+"The story was weak and the visuals were unimpressive",Negative
+"I did not like this movie and would not watch it again",Negative
+"The movie had a weak message and poor acting",Negative
+"Bad film with a boring story and forgettable music",Negative
+"The direction was poor and the movie felt outdated",Negative
+"The film was messy and badly written",Negative
+"I was bored throughout the entire movie",Negative
+"The performances were weak and the story made no sense",Negative
+"A disappointing movie with poor character development",Negative
+"The movie was dull and emotionally empty",Negative
+"The story was predictable and the actors did a bad job",Negative
+"This was one of the worst movies I have seen recently",Negative
+"The film was slow confusing and not enjoyable",Negative
+"I disliked the pacing and the ending was terrible",Negative
+"The movie was poorly made and full of forgettable moments",Negative
+"The movie was good and I enjoyed the performances",Positive
+"The film had a nice story and strong direction",Positive
+"I loved the characters and the emotional ending",Positive
+"The movie was fun entertaining and worth watching",Positive
+"The story was interesting and the acting felt natural",Positive
+"This movie was bad and the story was boring",Negative
+"The film felt slow and the acting was not convincing",Negative
+"I disliked the movie because it was predictable",Negative
+"The movie was not interesting and the ending was weak",Negative
+"The characters were boring and the film was disappointing",Negative
+"The movie was excellent and the acting felt natural",Positive
+"I enjoyed the story and the characters were memorable",Positive
+"The film was well directed and emotionally strong",Positive
+"The performances were excellent and the pacing was smooth",Positive
+"The movie was fun engaging and worth watching",Positive
+"The story was touching and the ending was satisfying",Positive
+"I loved the visuals and the music was beautiful",Positive
+"The acting was convincing and the plot was interesting",Positive
+"This was a very enjoyable and impressive film",Positive
+"The movie had strong writing and great performances",Positive
+"The film was entertaining with a meaningful story",Positive
+"I liked the characters and the direction was excellent",Positive
+"The movie felt fresh creative and emotionally rich",Positive
+"The story kept me engaged from start to finish",Positive
+"The film had great acting and a powerful message",Positive
+"I enjoyed the movie because it was thoughtful and moving",Positive
+"The visuals were beautiful and the story was strong",Positive
+"The movie was charming and very well made",Positive
+"The performances were believable and the film was enjoyable",Positive
+"This film was inspiring and full of great moments",Positive
+"The movie was awful and the acting felt fake",Negative
+"I disliked the story because it was boring and weak",Negative
+"The film was poorly directed and emotionally empty",Negative
+"The performances were bad and the pacing was slow",Negative
+"The movie was dull confusing and not worth watching",Negative
+"The story was predictable and the ending was disappointing",Negative
+"I hated the visuals and the music was annoying",Negative
+"The acting was unconvincing and the plot was weak",Negative
+"This was a very boring and disappointing film",Negative
+"The movie had weak writing and poor performances",Negative
+"The film was messy with a forgettable story",Negative
+"I disliked the characters and the direction was terrible",Negative
+"The movie felt outdated slow and emotionally flat",Negative
+"The story failed to keep me interested",Negative
+"The film had bad acting and a weak message",Negative
+"I disliked the movie because it was dull and pointless",Negative
+"The visuals were poor and the story was weak",Negative
+"The movie was annoying and badly made",Negative
+"The performances were unbelievable and the film was boring",Negative
+"This film was disappointing and full of weak moments",Negative
+"The acting was great but the story was predictable",Positive
+"The movie started slowly but became enjoyable later",Positive
+"The plot was simple but the performances were excellent",Positive
+"The ending was predictable but the movie was still entertaining",Positive
+"The story had flaws but the acting was strong",Positive
+"The movie was long but emotionally satisfying",Positive
+"The film had some weak scenes but overall it was good",Positive
+"The pacing was uneven but the characters were engaging",Positive
+"The visuals were average but the story was meaningful",Positive
+"The movie was not perfect but I still enjoyed it",Positive
+"The acting was good but the movie was too boring",Negative
+"The movie started well but became disappointing later",Negative
+"The plot had potential but the execution was poor",Negative
+"The ending was interesting but the film was mostly dull",Negative
+"The story had a good idea but the acting was weak",Negative
+"The movie looked nice but felt emotionally empty",Negative
+"The film had some good scenes but overall it was bad",Negative
+"The characters were interesting but the pacing was terrible",Negative
+"The visuals were good but the story made no sense",Negative
+"The movie was not terrible but I did not enjoy it",Negative
+"The movie delivered a powerful story with believable performances",Positive
+"I enjoyed the film because every scene felt meaningful",Positive
+"The acting was excellent and the story stayed interesting",Positive
+"The film had strong emotions and memorable characters",Positive
+"This movie was beautifully made and easy to enjoy",Positive
+"The story was simple but the execution was excellent",Positive
+"I liked the movie because it felt honest and engaging",Positive
+"The performances made the film feel real and touching",Positive
+"The movie was exciting from the opening scene to the ending",Positive
+"The direction was confident and the pacing worked well",Positive
+"The film balanced humor emotion and drama very well",Positive
+"I enjoyed the characters and the story had real depth",Positive
+"The movie had a satisfying ending and strong acting",Positive
+"The visuals were impressive and the story was enjoyable",Positive
+"The film felt fresh thoughtful and entertaining",Positive
+"The actors gave strong performances throughout the movie",Positive
+"The movie kept me interested without feeling slow",Positive
+"The story was emotional and the music supported it well",Positive
+"I would recommend this movie because it was well made",Positive
+"The film had great energy and a meaningful message",Positive
+"The movie was entertaining and the cast did a great job",Positive
+"The story was engaging and the ending felt earned",Positive
+"The acting felt natural and the dialogue was strong",Positive
+"The film was enjoyable because it had heart and purpose",Positive
+"The movie was creative and full of strong moments",Positive
+"The pacing was smooth and the story was easy to follow",Positive
+"The film made me care about the characters",Positive
+"The movie had excellent scenes and emotional weight",Positive
+"I liked the film because it was thoughtful and entertaining",Positive
+"The story was well written and the acting was convincing",Positive
+"The movie was inspiring and beautifully acted",Positive
+"The film had strong direction and a satisfying story",Positive
+"The performances carried the movie in a great way",Positive
+"The story felt original and the movie was enjoyable",Positive
+"The film was charming and very easy to watch",Positive
+"The movie had a great balance of emotion and entertainment",Positive
+"The acting was powerful and the plot was interesting",Positive
+"I enjoyed the film because it never felt boring",Positive
+"The movie had a clear story and strong character development",Positive
+"The film was touching and the ending worked well",Positive
+"The movie looked great and the performances were strong",Positive
+"The story was moving and the actors were excellent",Positive
+"This film was better than I expected and very enjoyable",Positive
+"The movie had good writing and strong emotional scenes",Positive
+"The characters felt real and the story was engaging",Positive
+"The film was entertaining with impressive direction",Positive
+"I liked the movie because it had strong pacing",Positive
+"The movie was enjoyable and the message was powerful",Positive
+"The film had excellent acting and a beautiful story",Positive
+"The movie was satisfying and worth watching again",Positive
+"The movie was disappointing and failed to hold my attention",Negative
+"I did not enjoy the film because the story was weak",Negative
+"The acting was flat and the movie felt lifeless",Negative
+"The film was boring and the characters were forgettable",Negative
+"The movie had poor pacing and weak direction",Negative
+"The story was messy and the ending felt lazy",Negative
+"I disliked the movie because it felt pointless",Negative
+"The performances were unconvincing and the plot was dull",Negative
+"The movie was slow and lacked emotional impact",Negative
+"The direction was weak and the film felt confused",Negative
+"The film tried to be emotional but felt empty",Negative
+"The characters were poorly written and hard to care about",Negative
+"The movie had a weak ending and boring scenes",Negative
+"The visuals were average and the story was bad",Negative
+"The film felt outdated and poorly executed",Negative
+"The actors struggled with weak dialogue throughout",Negative
+"The movie failed to keep me interested",Negative
+"The story was dull and the music did not help",Negative
+"I would not recommend this movie because it was poorly made",Negative
+"The film had no energy and no clear message",Negative
+"The movie was forgettable and the cast felt wasted",Negative
+"The story was predictable and the ending was weak",Negative
+"The acting felt forced and the dialogue was poor",Negative
+"The film was disappointing because it lacked purpose",Negative
+"The movie was confusing and full of weak moments",Negative
+"The pacing was uneven and the story was hard to follow",Negative
+"The film made it difficult to care about anyone",Negative
+"The movie had bad scenes and no emotional weight",Negative
+"I disliked the film because it was dull and uninteresting",Negative
+"The story was poorly written and the acting was awkward",Negative
+"The movie was frustrating and badly acted",Negative
+"The film had weak direction and a forgettable story",Negative
+"The performances could not save the boring movie",Negative
+"The story felt recycled and the movie was not enjoyable",Negative
+"The film was annoying and hard to sit through",Negative
+"The movie had no balance between drama and entertainment",Negative
+"The acting was weak and the plot was predictable",Negative
+"I disliked the film because it felt slow throughout",Negative
+"The movie had a confusing story and poor character development",Negative
+"The film was empty and the ending did not work",Negative
+"The movie looked cheap and the performances were weak",Negative
+"The story was shallow and the actors were disappointing",Negative
+"This film was worse than I expected and not enjoyable",Negative
+"The movie had lazy writing and weak emotional scenes",Negative
+"The characters felt fake and the story was boring",Negative
+"The film was dull with poor direction",Negative
+"I disliked the movie because the pacing was terrible",Negative
+"The movie was disappointing and the message was unclear",Negative
+"The film had bad acting and a boring story",Negative
+"The movie was not satisfying and not worth watching again",Negative
+"The film pulled me in quickly and kept the story emotionally grounded",Positive
+"I liked how the characters changed throughout the movie",Positive
+"The movie had strong performances and a satisfying final act",Positive
+"The story was clear engaging and easy to connect with",Positive
+"The film had a slow start but became very rewarding",Positive
+"The acting felt honest and the emotional scenes worked well",Positive
+"The movie was entertaining without feeling shallow",Positive
+"The plot was simple but the characters made it enjoyable",Positive
+"The film had great chemistry between the lead actors",Positive
+"I enjoyed the humor and the story had real heart",Positive
+"The movie was beautifully shot and the pacing felt right",Positive
+"The performances were strong enough to carry the whole film",Positive
+"The film had a thoughtful story and a memorable ending",Positive
+"I liked the direction and the movie never felt boring",Positive
+"The story was emotional without feeling forced",Positive
+"The movie had a nice balance of drama and entertainment",Positive
+"The acting was convincing and the dialogue felt natural",Positive
+"The film was enjoyable because the characters felt real",Positive
+"The movie had a strong message and delivered it well",Positive
+"I was surprised by how much I enjoyed this film",Positive
+"The story built slowly but the payoff was worth it",Positive
+"The movie was fun charming and easy to recommend",Positive
+"The film had excellent pacing and a strong emotional core",Positive
+"The actors gave believable performances from start to finish",Positive
+"The movie made good use of its simple story",Positive
+"The film was engaging and had several memorable scenes",Positive
+"The ending felt satisfying and matched the story well",Positive
+"The movie had strong writing and impressive character moments",Positive
+"I enjoyed the film because it felt sincere and well made",Positive
+"The story was predictable but still entertaining",Positive
+"The visuals were strong and the performances were even better",Positive
+"The movie was warm thoughtful and enjoyable",Positive
+"The film had a good rhythm and never dragged",Positive
+"The characters were interesting and easy to care about",Positive
+"The movie handled its emotional moments very well",Positive
+"The acting was excellent and the story had depth",Positive
+"The film was better than expected and worth watching",Positive
+"The movie had some flaws but the overall experience was positive",Positive
+"The direction was sharp and the story stayed focused",Positive
+"The film was entertaining and emotionally satisfying",Positive
+"The movie failed to connect and felt empty",Negative
+"I found the story dull and the characters uninteresting",Negative
+"The film had weak performances and poor pacing",Negative
+"The movie dragged for too long without a strong payoff",Negative
+"The plot was messy and difficult to care about",Negative
+"The acting felt stiff and the dialogue sounded unnatural",Negative
+"The film was disappointing because the story lacked focus",Negative
+"The movie had a good idea but poor execution",Negative
+"The characters were flat and the ending felt rushed",Negative
+"I lost interest halfway through the movie",Negative
+"The film looked decent but the story was weak",Negative
+"The movie was predictable and emotionally empty",Negative
+"The performances were not strong enough to save the film",Negative
+"The story felt recycled and offered nothing fresh",Negative
+"The movie had awkward dialogue and slow pacing",Negative
+"The film tried to be serious but felt boring",Negative
+"I did not care about the characters or the conflict",Negative
+"The movie was too long and not engaging enough",Negative
+"The ending felt lazy and unsatisfying",Negative
+"The film had poor writing and forgettable scenes",Negative
+"The acting was uneven and the story lacked energy",Negative
+"The movie felt confused about what it wanted to be",Negative
+"The pacing was terrible and the plot went nowhere",Negative
+"The film had no emotional impact and felt flat",Negative
+"The movie was hard to finish because it was so dull",Negative
+"The characters made choices that felt forced and unrealistic",Negative
+"The story was thin and the movie felt stretched",Negative
+"The film had some nice visuals but little substance",Negative
+"The movie was frustrating and not enjoyable",Negative
+"The performances felt weak and the direction lacked confidence",Negative
+"The story never became interesting enough to matter",Negative
+"The film was forgettable and poorly structured",Negative
+"The movie had too many boring scenes and no strong payoff",Negative
+"The dialogue was weak and the acting felt uncomfortable",Negative
+"The film lacked tension emotion and originality",Negative
+"The movie had potential but wasted it completely",Negative
+"The story was confusing and the characters felt fake",Negative
+"The movie was disappointing from beginning to end",Negative
+"The film felt slow predictable and poorly written",Negative
+"The movie had a strong opening and kept me interested with believable characters",Positive
+"I enjoyed the film because the story felt emotional without being too dramatic",Positive
+"The lead actor carried the movie with a very natural performance",Positive
+"The plot was simple but the execution made it enjoyable",Positive
+"The film had a nice pace and never felt boring",Positive
+"I liked how the movie balanced humor and serious moments",Positive
+"The characters felt real and the ending was satisfying",Positive
+"The movie was better than I expected and easy to recommend",Positive
+"The story had heart and the performances made it work",Positive
+"I enjoyed the direction and the movie looked very polished",Positive
+"The film was entertaining from start to finish",Positive
+"The emotional scenes worked because the acting felt honest",Positive
+"The movie had strong writing and memorable character moments",Positive
+"I liked the chemistry between the actors and the story was engaging",Positive
+"The film had a predictable story but it was still enjoyable",Positive
+"The movie was charming and had several genuinely funny scenes",Positive
+"The performances were strong and the pacing was smooth",Positive
+"I thought the movie delivered exactly what it promised",Positive
+"The story was touching and the final scene worked really well",Positive
+"The film had beautiful visuals and a meaningful message",Positive
+"The movie kept me invested even when the plot was familiar",Positive
+"I enjoyed the character development throughout the film",Positive
+"The acting was convincing and the dialogue felt natural",Positive
+"The movie was fun emotional and worth watching",Positive
+"The film had a few slow moments but overall it was very good",Positive
+"The story felt sincere and the actors did a great job",Positive
+"The movie had good energy and never lost my attention",Positive
+"I liked the ending because it felt earned",Positive
+"The film was well made and had strong emotional weight",Positive
+"The movie had a simple message but delivered it beautifully",Positive
+"The actors made the characters feel relatable and human",Positive
+"I enjoyed the soundtrack and the visuals were impressive",Positive
+"The story was engaging even though it was not completely original",Positive
+"The movie had a warm tone and satisfying conclusion",Positive
+"The film was thoughtful and surprisingly moving",Positive
+"The pacing was good and the story stayed focused",Positive
+"The movie had enough emotion and humor to keep me entertained",Positive
+"I liked the film because it felt genuine and well acted",Positive
+"The lead performance was excellent and made the story stronger",Positive
+"The movie had a strong emotional core and good direction",Positive
+"The film was enjoyable and had a lot of heart",Positive
+"The story was easy to follow and the characters were likable",Positive
+"The movie was entertaining even with a few predictable scenes",Positive
+"I thought the film handled its serious moments very well",Positive
+"The performances were believable and the story was satisfying",Positive
+"The movie had a nice mix of drama and lighthearted moments",Positive
+"The film was engaging and had a strong final act",Positive
+"I enjoyed the movie because it felt fresh enough to stand out",Positive
+"The story was meaningful and the actors gave strong performances",Positive
+"The movie had great pacing and a satisfying emotional payoff",Positive
+"The film was not perfect but I still had a great time watching it",Positive
+"The movie had some familiar ideas but used them very well",Positive
+"I liked the way the film developed its main character",Positive
+"The acting was strong and the story kept building nicely",Positive
+"The movie was enjoyable because it respected the audience",Positive
+"The film had good writing and a very satisfying ending",Positive
+"I enjoyed the emotional journey of the characters",Positive
+"The movie had a strong cast and a well told story",Positive
+"The story was simple but the performances gave it depth",Positive
+"The film was entertaining and emotionally rewarding",Positive
+"The movie had a few flaws but the overall experience was positive",Positive
+"I liked the film because it had personality and charm",Positive
+"The acting felt grounded and the scenes flowed naturally",Positive
+"The movie had a strong message without feeling preachy",Positive
+"The film looked great and the story was easy to connect with",Positive
+"The movie was enjoyable and had several standout moments",Positive
+"I thought the story was thoughtful and the ending was strong",Positive
+"The performances made the movie feel much better than expected",Positive
+"The film was engaging because the characters had clear motivations",Positive
+"The movie had emotional depth and solid direction",Positive
+"I enjoyed the film even though it was slower in the middle",Positive
+"The story was interesting and the cast worked well together",Positive
+"The movie was well paced and emotionally satisfying",Positive
+"The film had a familiar setup but a strong execution",Positive
+"I liked the dialogue and the actors delivered it well",Positive
+"The movie was enjoyable and left a good impression",Positive
+"The story had enough surprises to keep things interesting",Positive
+"The film was heartfelt and the performances felt real",Positive
+"The movie had strong scenes and a satisfying conclusion",Positive
+"I enjoyed the movie because it felt honest and entertaining",Positive
+"The film had a good balance of emotion comedy and drama",Positive
+"The lead actor gave a performance that made the movie memorable",Positive
+"The story was engaging and the direction was confident",Positive
+"The movie had good pacing and a clear emotional arc",Positive
+"I liked the way the film built tension and resolved it",Positive
+"The movie was fun to watch and had a strong ending",Positive
+"The film had meaningful character moments and solid acting",Positive
+"The story was not groundbreaking but it was handled very well",Positive
+"The movie was enjoyable because the cast had great chemistry",Positive
+"I thought the film was well written and emotionally engaging",Positive
+"The movie had a satisfying story and strong performances",Positive
+"The film was entertaining and had enough depth to be memorable",Positive
+"The movie worked because the characters felt believable",Positive
+"I enjoyed the visuals the music and the emotional tone",Positive
+"The story kept moving and the film never felt too long",Positive
+"The movie had a thoughtful ending that made the story stronger",Positive
+"The film was enjoyable and better than most similar movies",Positive
+"I liked the acting and the story had a lot of heart",Positive
+"The movie was touching entertaining and easy to recommend",Positive
+"The film had strong direction and a very good cast",Positive
+"The movie failed to keep me interested after the first few scenes",Negative
+"I found the story boring and the characters hard to care about",Negative
+"The acting felt weak and the dialogue sounded unnatural",Negative
+"The film had a decent idea but the execution was poor",Negative
+"The movie was slow predictable and not very engaging",Negative
+"The characters felt flat and the ending was disappointing",Negative
+"I wanted to like the movie but it never came together",Negative
+"The pacing was terrible and the story dragged too much",Negative
+"The film looked fine but the writing was very weak",Negative
+"The movie had no emotional impact and felt forgettable",Negative
+"The performances were uneven and the plot was messy",Negative
+"I lost interest because the story felt repetitive",Negative
+"The movie tried to be emotional but it felt forced",Negative
+"The film had too many slow scenes and no real payoff",Negative
+"The story was confusing and the characters made no sense",Negative
+"The acting was stiff and the movie felt lifeless",Negative
+"I disliked the movie because it felt empty and dull",Negative
+"The ending felt rushed and did not satisfy the story",Negative
+"The movie had weak writing and awkward dialogue",Negative
+"The film was disappointing despite having a decent cast",Negative
+"The story had potential but wasted most of it",Negative
+"The movie felt too long and lacked energy",Negative
+"The characters were not interesting enough to follow",Negative
+"The film was predictable and emotionally flat",Negative
+"The acting could not save the weak screenplay",Negative
+"I did not enjoy the movie because it felt pointless",Negative
+"The plot moved slowly and never became exciting",Negative
+"The film lacked focus and the scenes felt disconnected",Negative
+"The movie was frustrating because nothing really worked",Negative
+"The story was shallow and the performances were forgettable",Negative
+"The film had some nice visuals but very little substance",Negative
+"The movie felt like it was trying too hard without saying much",Negative
+"I found the dialogue awkward and the pacing uneven",Negative
+"The characters felt fake and the story was unconvincing",Negative
+"The movie had a weak final act and poor emotional payoff",Negative
+"The film was dull and failed to create tension",Negative
+"The story felt recycled and offered nothing new",Negative
+"The movie was not terrible but it was not enjoyable either",Negative
+"The acting was average and the story was boring",Negative
+"The film had a messy structure and weak direction",Negative
+"I disliked the movie because it never became interesting",Negative
+"The pacing was slow and the ending did not work",Negative
+"The movie had too many predictable moments",Negative
+"The story lacked depth and the characters were poorly written",Negative
+"The film was forgettable and emotionally empty",Negative
+"The movie felt rushed in some parts and slow in others",Negative
+"The performances felt forced and the story lacked heart",Negative
+"I thought the film wasted a good concept",Negative
+"The movie was hard to sit through because it dragged",Negative
+"The story did not have enough tension or emotion",Negative
+"The film had weak character development and poor pacing",Negative
+"The movie looked polished but felt hollow",Negative
+"I disliked the ending because it felt lazy",Negative
+"The acting was not convincing and the scenes felt awkward",Negative
+"The story was too predictable to be interesting",Negative
+"The film had no memorable moments",Negative
+"The movie felt boring even during scenes that should have been exciting",Negative
+"The characters lacked depth and the plot was thin",Negative
+"The film was disappointing because it had no clear direction",Negative
+"The movie had weak humor and poor dramatic scenes",Negative
+"I found the movie dull and emotionally disconnected",Negative
+"The story was confusing without being interesting",Negative
+"The film did not give me a reason to care",Negative
+"The movie had poor pacing and a forgettable ending",Negative
+"The performances were bland and the writing was lazy",Negative
+"The film felt unfinished and poorly planned",Negative
+"The movie became boring very quickly",Negative
+"The story had no real surprises and no emotional weight",Negative
+"The film tried to be clever but ended up confusing",Negative
+"The movie had a weak script and forgettable characters",Negative
+"I disliked the movie because the tone felt inconsistent",Negative
+"The acting was uneven and the story lacked purpose",Negative
+"The film felt too generic to be memorable",Negative
+"The movie had a few good moments but mostly disappointed me",Negative
+"The story never found a strong direction",Negative
+"The film lacked chemistry between the main actors",Negative
+"The movie was slow and did not reward my patience",Negative
+"The characters were annoying and the plot was weak",Negative
+"The film had poor dialogue and no emotional impact",Negative
+"The movie was disappointing from start to finish",Negative
+"The story was poorly paced and hard to care about",Negative
+"The film had a weak message and poor execution",Negative
+"The movie was forgettable despite a promising premise",Negative
+"The acting felt awkward and the story felt fake",Negative
+"The film had some interesting ideas but failed to develop them",Negative
+"The movie was boring and the final scene felt meaningless",Negative
+"The story did not connect and the movie felt empty",Negative
+"The film was not engaging and the characters were dull",Negative
+"The movie had a bad rhythm and weak emotional scenes",Negative
+"The performances lacked energy and the plot went nowhere",Negative
+"The film had no charm and very little entertainment value",Negative
+"The movie felt like a missed opportunity",Negative
+"The story was dull and the direction lacked confidence",Negative
+"The film failed to deliver a satisfying experience",Negative
+"The movie was predictable slow and not worth watching again",Negative
+"The characters were underdeveloped and the ending felt cheap",Negative
+"The film had too many weak scenes and no strong payoff",Negative
+"The movie was poorly written and emotionally flat",Negative
+"The story felt lifeless and the movie dragged badly",Negative
+"The movie had beautiful visuals but the story was hollow and disappointing",Negative
+"The cast was talented but the characters were poorly written and forgettable",Negative
+"The film looked impressive but the plot was boring and emotionally empty",Negative
+"The acting was strong but the movie failed because the story had no depth",Negative
+"The visuals were great but none of it mattered because the characters felt fake",Negative
+"The movie started well but became dull and disconnected by the end",Negative
+"The film had a few impressive scenes but the overall story was weak",Negative
+"The cast did their best but the script was too poor to enjoy",Negative
+"The movie looked expensive but felt empty and lifeless",Negative
+"The direction was stylish but the story never became meaningful",Negative
+"The first half was slow but the ending was emotional and satisfying",Positive
+"The story had flaws but the performances made the movie enjoyable",Positive
+"The movie was predictable but the emotional ending worked well",Positive
+"The pacing was uneven but the characters were engaging enough",Positive
+"The film had weak moments but overall it was entertaining",Positive
+"The dialogue was simple but the story had real heart",Positive
+"The movie looked ordinary but the acting made it memorable",Positive
+"The plot was familiar but the execution was excellent",Positive
+"The film started slowly but became powerful near the end",Positive
+"The story was not perfect but I still enjoyed the movie",Positive
